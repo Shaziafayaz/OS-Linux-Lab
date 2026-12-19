@@ -1,0 +1,36 @@
+# Process status
+ps
+ps -ef
+ps aux
+ps -u $USER
+ps -p PID
+
+# Process monitoring
+top
+
+# Process termination
+sleep 300 &
+jobs -l
+ps -ef | grep '[s]leep 300'
+kill PID
+ps -p PID
+
+# Force termination if necessary
+# kill -9 PID
+
+# Process priority
+nice -n 10 sleep 300 &
+ps -o pid,ni,cmd -C sleep
+renice 15 -p PID
+
+# Foreground and background processes
+sleep 300
+# Press Ctrl+Z
+jobs
+bg
+fg
+# Press Ctrl+C
+
+# Job numbers
+bg %1
+fg %1

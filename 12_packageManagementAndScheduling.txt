@@ -1,0 +1,29 @@
+# APT
+sudo apt update
+sudo apt upgrade
+sudo apt install vlc
+sudo apt remove vlc
+sudo apt purge vlc
+
+# DPKG
+sudo dpkg -i file.deb
+sudo dpkg -r package
+dpkg -l
+
+# Cron
+crontab -e
+
+# Daily task at 9:30 AM
+# 30 9 * * * echo "Good Morning"
+
+# Daily task at 8 AM
+# 0 8 * * * echo "Good Morning"
+
+crontab -l
+crontab -r
+
+# At
+at 5:00 PM
+# Enter command and press Ctrl+D
+atq
+atrm 2

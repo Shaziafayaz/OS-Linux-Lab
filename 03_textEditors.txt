@@ -1,0 +1,12 @@
+vim file_name.txt
+cat file_name.txt
+
+nano file1.txt
+cat file1.txt
+
+chmod a-w file1.txt
+ls -l file1.txt
+nano file1.txt
+
+chmod u+w file1.txt
+ls -l file1.txt

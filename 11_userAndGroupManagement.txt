@@ -1,0 +1,27 @@
+# Create a group
+sudo groupadd CSE
+
+# Create two users
+sudo useradd -m ali
+sudo useradd -m ahmad
+
+# Set passwords
+sudo passwd ali
+sudo passwd ahmad
+
+# Add users to the group
+sudo usermod -aG CSE ali
+sudo usermod -aG CSE ahmad
+
+# Display user groups
+groups ali
+groups ahmad
+
+# Additional user management commands
+# sudo usermod -l newname ali
+# sudo userdel ali
+
+# Additional group management commands
+# sudo groupadd students
+# sudo groupmod -n newgroup students
+# sudo groupdel students

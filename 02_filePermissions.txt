@@ -1,0 +1,9 @@
+touch permission.txt
+ls -l permission.txt
+chmod +x permission.txt
+ls -l permission.txt
+chmod 775 permission.txt
+ls -l permission.txt
+
+
+
